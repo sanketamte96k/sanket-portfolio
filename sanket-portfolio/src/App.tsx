@@ -645,7 +645,7 @@ export default function App() {
                 </div>
                 <div className="hero-academic-pill">
                   <GraduationCap size={13} aria-hidden="true" />
-                  <span>Zeal College of Engineering, Pune (8.34 CGPA)</span>
+                  <span>Zeal College of Engineering, Pune (8.39 CGPA)</span>
                 </div>
               </motion.div>
 
@@ -674,7 +674,7 @@ export default function App() {
               {/* Concise Factual Introduction */}
               <motion.p className="hero-bio" variants={fadeInUp} custom={5}>
                 Information Technology engineering undergraduate at{' '}
-                <strong className="text-white">Zeal College of Engineering and Research, Pune</strong> (CGPA 8.34).
+                <strong className="text-white">Zeal College of Engineering and Research, Pune</strong> (CGPA 8.39).
                 Specialized in architecting high-performance Java backend microservices with Spring Boot,
                 robust relational databases, and crafting sleek, modern web experiences.
               </motion.p>
@@ -771,7 +771,7 @@ export default function App() {
                       <GraduationCap size={15} aria-hidden="true" />
                     </div>
                     <div className="floating-badge-content">
-                      <span className="floating-badge-title">8.34 CGPA • Merit</span>
+                      <span className="floating-badge-title">8.39 CGPA • Merit</span>
                       <span className="floating-badge-subtitle">B.Tech IT • Zeal Pune</span>
                     </div>
                   </div>
@@ -880,7 +880,7 @@ export default function App() {
 
         {/* ==========================================================================
             FEATURED ENGINEERING PROJECTS SHOWCASE (#work)
-            Exact 3 Projects: SignalForge, College Management System, Flipkart Clone
+            Exact 3 Projects: AlgoForge, College Management System, Flipkart Clone
             Premium Cinematic 3-Column Horizontal Row on Desktop
             ========================================================================== */}
         <section id="work" className="projects-section" aria-label="Featured Projects Showcase">
@@ -914,14 +914,14 @@ export default function App() {
             viewport={{ once: true, amount: 0.01, margin: "100px 0px" }}
           >
             {/* ================================================================
-                PROJECT 01: SIGNALFORGE
-                Quantitative Research & Backtesting Engine
+                PROJECT 01: ALGOFORGE
+                Quantitative Research & Strategy Validation Platform
                 ================================================================ */}
             <motion.article
               className="showcase-card-article"
               variants={cardEntrance}
               custom={1}
-              aria-labelledby="project-signalforge-title"
+              aria-labelledby="project-algoforge-title"
             >
               <Project3DCard className="showcase-project-card" glowColor="violet">
                 {/* 1. Header Bar */}
@@ -934,11 +934,11 @@ export default function App() {
                   <div className="showcase-header-actions">
                     <span className="showcase-mode-pill">Paper Sim</span>
                     <a
-                      href="https://github.com/sanketamte96k/SignalForge"
+                      href="https://github.com/sanketamte96k/AlgoForge"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="showcase-icon-link"
-                      aria-label="View SignalForge code on GitHub in a new tab"
+                      aria-label="View AlgoForge code on GitHub in a new tab"
                     >
                       <GitHubIcon size={14} />
                       <ArrowUpRight size={13} aria-hidden="true" />
@@ -954,10 +954,10 @@ export default function App() {
                       <span className="dot dot-min" />
                       <span className="dot dot-max" />
                     </div>
-                    <span className="terminal-path">signalforge // replay_engine.py</span>
+                    <span className="terminal-path">algoforge // strategy_engine</span>
                     <div className="terminal-quote-strip">
-                      <span className="ticker-code">NIFTY50</span>
-                      <span className="ticker-change">+1.34%</span>
+                      <span className="ticker-code">PAPER</span>
+                      <span className="ticker-change">SIMULATION</span>
                     </div>
                   </div>
 
@@ -972,12 +972,12 @@ export default function App() {
                     {/* SVG Spline Mesh */}
                     <svg className="chart-svg-mesh" viewBox="0 0 400 120" preserveAspectRatio="none">
                       <defs>
-                        <linearGradient id="signalforgeGradient" x1="0" y1="0" x2="0" y2="1">
+                        <linearGradient id="algoforgeGradient" x1="0" y1="0" x2="0" y2="1">
                           <stop offset="0%" stopColor="#10b981" stopOpacity="0.25" />
                           <stop offset="55%" stopColor="#8b5cf6" stopOpacity="0.08" />
                           <stop offset="100%" stopColor="#8b5cf6" stopOpacity="0.0" />
                         </linearGradient>
-                        <linearGradient id="signalforgeSplineStroke" x1="0" y1="0" x2="1" y2="0">
+                        <linearGradient id="algoforgeSplineStroke" x1="0" y1="0" x2="1" y2="0">
                           <stop offset="0%" stopColor="#3b82f6" />
                           <stop offset="40%" stopColor="#8b5cf6" />
                           <stop offset="80%" stopColor="#10b981" />
@@ -993,13 +993,13 @@ export default function App() {
                       {/* Area Fill */}
                       <path
                         d="M 0 100 Q 55 90, 110 75 T 210 55 T 310 32 T 400 16 L 400 120 L 0 120 Z"
-                        fill="url(#signalforgeGradient)"
+                        fill="url(#algoforgeGradient)"
                       />
                       {/* Animated Spline Path */}
                       <path
                         d="M 0 100 Q 55 90, 110 75 T 210 55 T 310 32 T 400 16"
                         fill="none"
-                        stroke="url(#signalforgeSplineStroke)"
+                        stroke="url(#algoforgeSplineStroke)"
                         strokeWidth="2.2"
                         className="panoramic-animated-spline"
                       />
@@ -1044,30 +1044,30 @@ export default function App() {
                 {/* 3. Card Body: Identity, Description & Technologies */}
                 <div className="showcase-card-body">
                   <div className="showcase-title-group">
-                    <h3 id="project-signalforge-title" className="showcase-card-title">SignalForge</h3>
-                    <span className="showcase-tagline">Quantitative Strategy &amp; Replay Engine</span>
+                    <h3 id="project-algoforge-title" className="showcase-card-title">AlgoForge</h3>
+                    <span className="showcase-tagline">Quantitative Research &amp; Strategy Engine</span>
                   </div>
 
                   <p className="showcase-description">
-                    A quantitative strategy backtesting platform engineered for multi-timeframe market data replay. Incorporates technical-indicator validation, regime classification, and cost/slippage modeling in a strict paper-trading simulation environment.
+                    A quantitative trading research and strategy validation platform built with a Java Spring Boot backend and React TypeScript frontend. Features risk-validated paper-trading simulation, order and fill lifecycle tracking, and strategy analytics.
                   </p>
 
-                  <div className="showcase-tech-tags" aria-label="Technologies used in SignalForge">
-                    <span className="tech-badge">Python</span>
-                    <span className="tech-badge">Pandas</span>
-                    <span className="tech-badge">NumPy</span>
-                    <span className="tech-badge">pytest</span>
-                    <span className="tech-badge">Data Replay</span>
+                  <div className="showcase-tech-tags" aria-label="Technologies used in AlgoForge">
+                    <span className="tech-badge">Java 21</span>
+                    <span className="tech-badge">Spring Boot</span>
+                    <span className="tech-badge">React / TypeScript</span>
+                    <span className="tech-badge">MySQL</span>
+                    <span className="tech-badge">Paper Sim</span>
                   </div>
 
                   {/* 4. Action Bar */}
                   <div className="showcase-actions-bar">
                     <a
-                      href="https://github.com/sanketamte96k/SignalForge"
+                      href="https://github.com/sanketamte96k/AlgoForge"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="studio-primary-link"
-                      aria-label="View SignalForge repository on GitHub in a new tab"
+                      aria-label="View AlgoForge repository on GitHub in a new tab"
                     >
                       <GitHubIcon size={14} />
                       <span>View on GitHub</span>
@@ -1347,7 +1347,7 @@ export default function App() {
 
             <div className="showcase-dots-indicator" role="tablist" aria-label="Select project card">
               {[
-                { num: '01', name: 'SignalForge' },
+                { num: '01', name: 'AlgoForge' },
                 { num: '02', name: 'College ERP' },
                 { num: '03', name: 'Flipkart Clone' },
               ].map((proj, idx) => (
@@ -1427,7 +1427,7 @@ export default function App() {
                   <div className="about-metric-card">
                     <span className="metric-card-label">Cumulative GPA</span>
                     <span className="metric-card-value">
-                      8.34 <span className="metric-scale">/ 10.0</span>
+                      8.39 <span className="metric-scale">/ 10.0</span>
                     </span>
                     <span className="metric-subtext">Verified Academic Standing</span>
                   </div>

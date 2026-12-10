@@ -28,10 +28,10 @@ I'm **Sanket Amte**, a B.Tech Information Technology student at Zeal College of 
 
 ## 🚀 Featured Projects
 
-### 01 · SignalForge
-Trading-related software project.
+### 01 · AlgoForge
+Quantitative trading research and strategy validation platform.
 
-[↗ View on GitHub](https://github.com/sanketamte96k/SignalForge)
+[↗ View on GitHub](https://github.com/sanketamte96k/AlgoForge)
 
 ### 02 · College Management System
 College administration and management application.
