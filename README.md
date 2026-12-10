@@ -39,9 +39,9 @@ College administration and management application.
 [↗ View on GitHub](https://github.com/sanketamte96k/College-Management-Administration-System)
 
 ### 03 · Flipkart Clone
-E-commerce clone with a deployed demonstration.
+Full-stack e-commerce web application.
 
-[↗ Source Code](https://github.com/sanketamte96k/Flipkart-clone) · [↗ Live Demo](https://flipkart-clone-production-0c44.up.railway.app)
+[↗ View on GitHub](https://github.com/sanketamte96k/Flipkart-clone)
 
 ## ✨ Portfolio Highlights
 

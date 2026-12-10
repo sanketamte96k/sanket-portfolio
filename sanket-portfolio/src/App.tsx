@@ -1205,7 +1205,7 @@ export default function App() {
 
             {/* ================================================================
                 PROJECT 03: FLIPKART CLONE
-                Full-Stack Commerce // Production Live
+                Full-Stack Commerce // E-Commerce Platform
                 ================================================================ */}
             <motion.article
               className="showcase-card-article"
@@ -1222,9 +1222,7 @@ export default function App() {
                     <span className="showcase-category">FULL-STACK COMMERCE</span>
                   </div>
                   <div className="showcase-header-actions">
-                    <span className="showcase-live-pill">
-                      <span className="pulse-dot green" /> Live
-                    </span>
+                    <span className="showcase-mode-pill">Storefront</span>
                     <a
                       href="https://github.com/sanketamte96k/Flipkart-clone"
                       target="_blank"
@@ -1248,7 +1246,7 @@ export default function App() {
                     </div>
                     <span className="terminal-path">flipkart-clone // storefront</span>
                     <div className="terminal-quote-strip">
-                      <span className="store-live-tag">Railway Live</span>
+                      <span className="store-live-tag">Storefront UI</span>
                     </div>
                   </div>
 
@@ -1304,27 +1302,16 @@ export default function App() {
                   </div>
 
                   {/* 4. Action Bar */}
-                  <div className="showcase-actions-bar dual-actions">
-                    <a
-                      href="https://flipkart-clone-production-0c44.up.railway.app"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="studio-live-btn"
-                      aria-label="Open Flipkart Clone Live Demo in a new tab"
-                    >
-                      <ExternalLink size={13} aria-hidden="true" />
-                      <span>Live Demo</span>
-                    </a>
-
+                  <div className="showcase-actions-bar">
                     <a
                       href="https://github.com/sanketamte96k/Flipkart-clone"
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="studio-secondary-link"
+                      className="studio-primary-link"
                       aria-label="View Flipkart Clone repository on GitHub in a new tab"
                     >
                       <GitHubIcon size={14} />
-                      <span>GitHub</span>
+                      <span>View on GitHub</span>
                       <ArrowUpRight size={13} className="btn-arrow" aria-hidden="true" />
                     </a>
                   </div>
